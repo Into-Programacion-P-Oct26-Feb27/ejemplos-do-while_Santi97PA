@@ -40,7 +40,7 @@ public class Ejemplo02 {
                 bandera = false;
             }
         /*
-         lo que hace el or es q va comprobando si se cumple al menos una de varias condiciones
+         lo que hace el or es que va comprobando si se cumple al menos una de varias condiciones
             para cerra el ciclo, en este caso utilizando cualquiera de las 
             palabras s, si, yes, y. Al menos una debe cumplirse
         */
