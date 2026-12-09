@@ -26,11 +26,23 @@ public class Ejemplo01 {
     public static void main(String[] args) {
         int contador = 1;
         int suma = 0;
+        String informe = "";
         do {
+           informe = String.format("%s%d\n",informe,contador);
+          //informe = String.format("%d\n",contador);
+            suma = suma + contador;
         
             contador = contador + 1;
         } while (contador <= 10); 
-        System.out.printf("%d\n", suma);
+        informe = String.format("%sLa suma es: %d\n", informe, suma);
+        System.out.printf("%s\n", informe);
     }
 
 }
+/*
+1) informe: Va guardando el contenido anterior de informe y agrega el valor 
+actual de contador, permitiendo acumular todos los números del 1 al 10 con un salto de línea.
+
+2) informe: Reemplaza el contenido anterior de informe por el valor actual de contador,
+ por lo que solamente se guarda el último número del ciclo en este caso el 10.
+*/
