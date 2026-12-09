@@ -34,7 +34,7 @@ public class Ejemplo02 {
                 bandera = false;
             }
             
-        } while (bandera); // (bandera==true)
+        } while (bandera==true); // (bandera==true)
 
         System.out.printf("Listado de Notas\n%s\n", cadenaFinal);
     }

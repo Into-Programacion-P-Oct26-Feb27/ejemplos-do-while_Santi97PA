@@ -31,12 +31,19 @@ public class Ejemplo02 {
             cadenaFinal = String.format("%s%.2f\n", cadenaFinal, nota);
             entrada.nextLine(); // limpieza de buffer
 
-            System.out.println("Ingrese (s) si desea salir del ciclo ");
+            System.out.println("Ingrese (s) o (si) o(yes) o (y) si desea salir del ciclo ");
+            
             salida = entrada.nextLine();
 
-            
-            
-
+            if (salida.equals("s") || salida.equals("si") || salida.equals("yes") || 
+                    salida.equals("y")){// f
+                bandera = false;
+            }
+        /*
+         lo que hace el or es q va comprobando si se cumple al menos una de varias condiciones
+            para cerra el ciclo, en este caso utilizando cualquiera de las 
+            palabras s, si, yes, y. Al menos una debe cumplirse
+        */
         } while (bandera); // (bandera==true)
 
         System.out.printf("Listado de Notas\n%s\n", cadenaFinal);
